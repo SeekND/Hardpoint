@@ -3505,7 +3505,7 @@
     "manufacturer": "Anvil Aerospace",
     "hardpoints": [
       {
-        "port": "hardpoint_torpedo_turret",
+        "port": "hardpoint_remote_turret",
         "type": "turret",
         "size": 9,
         "size_min": 9,
@@ -3517,6 +3517,20 @@
         "size": 4,
         "size_min": 4,
         "size_max": 4
+      },
+      {
+        "port": "hardpoint_weapon_cockpit_01",
+        "type": "weapon",
+        "size": 1,
+        "size_min": 1,
+        "size_max": 1
+      },
+      {
+        "port": "hardpoint_weapon_cockpit_02",
+        "type": "weapon",
+        "size": 1,
+        "size_min": 1,
+        "size_max": 1
       }
     ],
     "components": [],
@@ -21975,6 +21989,412 @@
     "disabled": true
   },
   {
+    "id": "AEGS_Reclaimer_Boarded_001",
+    "name": "AEGS Reclaimer Boarded 001",
+    "source": "rec-auto",
+    "match": "auto-discovered",
+    "size": null,
+    "manufacturer": "Aegis Dynamics",
+    "hardpoints": [
+      {
+        "port": "hardpoint_turret/turret_left",
+        "parent_port": "hardpoint_turret",
+        "type": "gun",
+        "size": 5,
+        "size_min": 5,
+        "size_inferred": false,
+        "default_weapon_name": "CF-557 Galdereen Repeater",
+        "default_weapon_guid": "4170fcb0-0cef-4228-a3d5-7efc41ba4ea3",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_turret/turret_right",
+        "parent_port": "hardpoint_turret",
+        "type": "gun",
+        "size": 5,
+        "size_min": 5,
+        "size_inferred": false,
+        "default_weapon_name": "CF-557 Galdereen Repeater",
+        "default_weapon_guid": "4170fcb0-0cef-4228-a3d5-7efc41ba4ea3",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_bottom/turret_left",
+        "parent_port": "hardpoint_remote_turret_bottom",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_bottom/turret_right",
+        "parent_port": "hardpoint_remote_turret_bottom",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_front_left/turret_left",
+        "parent_port": "hardpoint_remote_turret_front_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_front_left/turret_right",
+        "parent_port": "hardpoint_remote_turret_front_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_front_right/turret_left",
+        "parent_port": "hardpoint_remote_turret_front_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_front_right/turret_right",
+        "parent_port": "hardpoint_remote_turret_front_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_rear_left/turret_left",
+        "parent_port": "hardpoint_remote_turret_rear_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_rear_left/turret_right",
+        "parent_port": "hardpoint_remote_turret_rear_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_rear_right/turret_left",
+        "parent_port": "hardpoint_remote_turret_rear_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_rear_right/turret_right",
+        "parent_port": "hardpoint_remote_turret_rear_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_top/turret_left",
+        "parent_port": "hardpoint_remote_turret_top",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_top/turret_right",
+        "parent_port": "hardpoint_remote_turret_top",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      }
+    ],
+    "components": [
+      {
+        "type": "Power Plant",
+        "name": "Main Powerplant",
+        "full": "Main Powerplant S4 Power Plant",
+        "size": 4,
+        "grade": null,
+        "class": null,
+        "count": 1
+      },
+      {
+        "type": "Cooler",
+        "name": "Algid",
+        "full": "Algid S4 Cooler",
+        "size": 4,
+        "grade": null,
+        "class": null,
+        "count": 1
+      },
+      {
+        "type": "Shield Generator",
+        "name": "RS-Barrier",
+        "full": "RS-Barrier S4 Shield Generator",
+        "size": 4,
+        "grade": null,
+        "class": null,
+        "count": 1
+      },
+      {
+        "type": "Quantum Drive",
+        "name": "Kama",
+        "full": "Kama Ind/C S3 Quantum Drive",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 1
+      }
+    ],
+    "cargo_scu": 420
+  },
+  {
+    "id": "AEGS_Reclaimer_Boarded_002",
+    "name": "AEGS Reclaimer Boarded 002",
+    "source": "rec-auto",
+    "match": "auto-discovered",
+    "size": null,
+    "manufacturer": "Aegis Dynamics",
+    "hardpoints": [
+      {
+        "port": "hardpoint_turret/turret_left",
+        "parent_port": "hardpoint_turret",
+        "type": "gun",
+        "size": 5,
+        "size_min": 5,
+        "size_inferred": false,
+        "default_weapon_name": "CF-557 Galdereen Repeater",
+        "default_weapon_guid": "4170fcb0-0cef-4228-a3d5-7efc41ba4ea3",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_turret/turret_right",
+        "parent_port": "hardpoint_turret",
+        "type": "gun",
+        "size": 5,
+        "size_min": 5,
+        "size_inferred": false,
+        "default_weapon_name": "CF-557 Galdereen Repeater",
+        "default_weapon_guid": "4170fcb0-0cef-4228-a3d5-7efc41ba4ea3",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_bottom/turret_left",
+        "parent_port": "hardpoint_remote_turret_bottom",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_bottom/turret_right",
+        "parent_port": "hardpoint_remote_turret_bottom",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_front_left/turret_left",
+        "parent_port": "hardpoint_remote_turret_front_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_front_left/turret_right",
+        "parent_port": "hardpoint_remote_turret_front_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_front_right/turret_left",
+        "parent_port": "hardpoint_remote_turret_front_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_front_right/turret_right",
+        "parent_port": "hardpoint_remote_turret_front_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_rear_left/turret_left",
+        "parent_port": "hardpoint_remote_turret_rear_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_rear_left/turret_right",
+        "parent_port": "hardpoint_remote_turret_rear_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_rear_right/turret_left",
+        "parent_port": "hardpoint_remote_turret_rear_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_rear_right/turret_right",
+        "parent_port": "hardpoint_remote_turret_rear_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_top/turret_left",
+        "parent_port": "hardpoint_remote_turret_top",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_remote_turret_top/turret_right",
+        "parent_port": "hardpoint_remote_turret_top",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      }
+    ],
+    "components": [
+      {
+        "type": "Power Plant",
+        "name": "Main Powerplant",
+        "full": "Main Powerplant S4 Power Plant",
+        "size": 4,
+        "grade": null,
+        "class": null,
+        "count": 1
+      },
+      {
+        "type": "Cooler",
+        "name": "Algid",
+        "full": "Algid S4 Cooler",
+        "size": 4,
+        "grade": null,
+        "class": null,
+        "count": 1
+      },
+      {
+        "type": "Shield Generator",
+        "name": "RS-Barrier",
+        "full": "RS-Barrier S4 Shield Generator",
+        "size": 4,
+        "grade": null,
+        "class": null,
+        "count": 1
+      },
+      {
+        "type": "Quantum Drive",
+        "name": "Kama",
+        "full": "Kama Ind/C S3 Quantum Drive",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 1
+      }
+    ],
+    "cargo_scu": 420
+  },
+  {
     "id": "AEGS_Sabre_Comet",
     "name": "AEGS Sabre Comet",
     "source": "rec-auto",
@@ -22306,6 +22726,153 @@
         "full": "Beacon Mil/C S1 Quantum Drive",
         "size": 1,
         "grade": "C",
+        "class": "Mil",
+        "count": 1
+      }
+    ],
+    "cargo_scu": 0
+  },
+  {
+    "id": "AEGS_Tiburon_Collector_Military",
+    "name": "AEGS Tiburon Collector Military",
+    "source": "rec-auto",
+    "match": "auto-discovered",
+    "size": null,
+    "manufacturer": "Aegis Dynamics",
+    "hardpoints": [
+      {
+        "port": "hardpoint_weapon",
+        "parent_port": null,
+        "type": "gun",
+        "size": 10,
+        "size_inferred": true,
+        "default_weapon_name": "Supremacy-10T Laser Beam",
+        "default_weapon_guid": "35e1362f-a28d-4db5-b514-569c62f56a45",
+        "source_detail": "inline-leaf"
+      },
+      {
+        "port": "hardpoint_turret_front_left/hardpoint_weapon_b",
+        "parent_port": "hardpoint_turret_front_left",
+        "type": "gun",
+        "size": 7,
+        "size_min": 7,
+        "size_inferred": false,
+        "default_weapon_name": "C-07T Cannon",
+        "default_weapon_guid": "abc07204-f051-4b33-ab6e-9b98305353db",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_turret_front_right/hardpoint_weapon_b",
+        "parent_port": "hardpoint_turret_front_right",
+        "type": "gun",
+        "size": 7,
+        "size_min": 7,
+        "size_inferred": false,
+        "default_weapon_name": "C-07T Cannon",
+        "default_weapon_guid": "abc07204-f051-4b33-ab6e-9b98305353db",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_turret_mid_left/hardpoint_weapon_a",
+        "parent_port": "hardpoint_turret_mid_left",
+        "type": "gun",
+        "size": 7,
+        "size_min": 7,
+        "size_inferred": false,
+        "default_weapon_name": "C-07T Cannon",
+        "default_weapon_guid": "abc07204-f051-4b33-ab6e-9b98305353db",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_turret_mid_right/hardpoint_weapon_a",
+        "parent_port": "hardpoint_turret_mid_right",
+        "type": "gun",
+        "size": 7,
+        "size_min": 7,
+        "size_inferred": false,
+        "default_weapon_name": "C-07T Cannon",
+        "default_weapon_guid": "abc07204-f051-4b33-ab6e-9b98305353db",
+        "source_detail": "mount"
+      },
+      {
+        "port": "Turret_Rear/hardpoint_weapon_left_lower",
+        "parent_port": "Turret_Rear",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      },
+      {
+        "port": "Turret_Rear/hardpoint_weapon_left_upper",
+        "parent_port": "Turret_Rear",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      },
+      {
+        "port": "Turret_Rear/hardpoint_weapon_right_lower",
+        "parent_port": "Turret_Rear",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      },
+      {
+        "port": "Turret_Rear/hardpoint_weapon_right_upper",
+        "parent_port": "Turret_Rear",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      }
+    ],
+    "components": [
+      {
+        "type": "Power Plant",
+        "name": "Fulgur",
+        "full": "Fulgur Mil/B S3 Power Plant",
+        "size": 3,
+        "grade": "B",
+        "class": "Mil",
+        "count": 2
+      },
+      {
+        "type": "Cooler",
+        "name": "Tempest",
+        "full": "Tempest Mil/B S3 Cooler",
+        "size": 3,
+        "grade": "B",
+        "class": "Mil",
+        "count": 2
+      },
+      {
+        "type": "Shield Generator",
+        "name": "FullBlock",
+        "full": "FullBlock Mil/B S3 Shield Generator",
+        "size": 3,
+        "grade": "B",
+        "class": "Mil",
+        "count": 2
+      },
+      {
+        "type": "Quantum Drive",
+        "name": "Balandin",
+        "full": "Balandin Mil/B S3 Quantum Drive",
+        "size": 3,
+        "grade": "B",
         "class": "Mil",
         "count": 1
       }
@@ -27041,8 +27608,8 @@
     "disabled": true
   },
   {
-    "id": "DRAK_Caterpillar_Boarded",
-    "name": "DRAK Caterpillar Boarded",
+    "id": "DRAK_Caterpillar_Boarded_001",
+    "name": "DRAK Caterpillar Boarded 001",
     "source": "rec-auto",
     "match": "auto-discovered",
     "size": null,
@@ -27131,12 +27698,197 @@
         "count": 1
       }
     ],
-    "cargo_scu": 576,
-    "disabled": true
+    "cargo_scu": 576
+  },
+  {
+    "id": "DRAK_Caterpillar_Boarded_002",
+    "name": "DRAK Caterpillar Boarded 002",
+    "source": "rec-auto",
+    "match": "auto-discovered",
+    "size": null,
+    "manufacturer": "Drake Interplanetary",
+    "hardpoints": [
+      {
+        "port": "hardpoint_turret_bottom/hardpoint_weapon_left",
+        "parent_port": "hardpoint_turret_bottom",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_turret_bottom/hardpoint_weapon_right",
+        "parent_port": "hardpoint_turret_bottom",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_turret_top/hardpoint_weapon_left",
+        "parent_port": "hardpoint_turret_top",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_turret_top/hardpoint_weapon_right",
+        "parent_port": "hardpoint_turret_top",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      }
+    ],
+    "components": [
+      {
+        "type": "Power Plant",
+        "name": "Ginzel",
+        "full": "Ginzel Ind/C S3 Power Plant",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 1
+      },
+      {
+        "type": "Cooler",
+        "name": "ThermalCore",
+        "full": "ThermalCore Ind/C S3 Cooler",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 2
+      },
+      {
+        "type": "Shield Generator",
+        "name": "Stronghold",
+        "full": "Stronghold Ind/C S3 Shield Generator",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 3
+      },
+      {
+        "type": "Quantum Drive",
+        "name": "Pontes",
+        "full": "Pontes Mil/C S3 Quantum Drive",
+        "size": 3,
+        "grade": "C",
+        "class": "Mil",
+        "count": 1
+      }
+    ],
+    "cargo_scu": 576
   },
   {
     "id": "DRAK_Caterpillar_Boarded_ShatteredBlade",
     "name": "DRAK Caterpillar Boarded ShatteredBlade",
+    "source": "rec-auto",
+    "match": "auto-discovered",
+    "size": null,
+    "manufacturer": "Drake Interplanetary",
+    "hardpoints": [
+      {
+        "port": "hardpoint_turret_bottom/hardpoint_weapon_left",
+        "parent_port": "hardpoint_turret_bottom",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_turret_bottom/hardpoint_weapon_right",
+        "parent_port": "hardpoint_turret_bottom",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_turret_top/hardpoint_weapon_left",
+        "parent_port": "hardpoint_turret_top",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_turret_top/hardpoint_weapon_right",
+        "parent_port": "hardpoint_turret_top",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      }
+    ],
+    "components": [
+      {
+        "type": "Power Plant",
+        "name": "Ginzel",
+        "full": "Ginzel Ind/C S3 Power Plant",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 1
+      },
+      {
+        "type": "Cooler",
+        "name": "ThermalCore",
+        "full": "ThermalCore Ind/C S3 Cooler",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 2
+      },
+      {
+        "type": "Shield Generator",
+        "name": "Stronghold",
+        "full": "Stronghold Ind/C S3 Shield Generator",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 3
+      },
+      {
+        "type": "Quantum Drive",
+        "name": "Pontes",
+        "full": "Pontes Mil/C S3 Quantum Drive",
+        "size": 3,
+        "grade": "C",
+        "class": "Mil",
+        "count": 1
+      }
+    ],
+    "cargo_scu": 576
+  },
+  {
+    "id": "DRAK_Caterpillar_Boarded_Story",
+    "name": "DRAK Caterpillar Boarded Story",
     "source": "rec-auto",
     "match": "auto-discovered",
     "size": null,
@@ -27415,8 +28167,8 @@
     "cargo_scu": 12
   },
   {
-    "id": "DRAK_Command_Module_Boarded",
-    "name": "DRAK Command Module Boarded",
+    "id": "DRAK_Command_Module_Collector_Industrial",
+    "name": "DRAK Command Module Collector Industrial",
     "source": "rec-auto",
     "match": "auto-discovered",
     "size": null,
@@ -28259,6 +29011,834 @@
     "cargo_scu": 0
   },
   {
+    "id": "DRAK_Ironclad_Assault_Collector_Military",
+    "name": "DRAK Ironclad Assault Collector Military",
+    "source": "rec-auto",
+    "match": "auto-discovered",
+    "size": null,
+    "manufacturer": "Drake Interplanetary",
+    "hardpoints": [
+      {
+        "port": "hardpoint_manned_turret_bottom/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_bottom",
+        "type": "gun",
+        "size": 5,
+        "size_min": 5,
+        "size_inferred": false,
+        "default_weapon_name": "AD5B Ballistic Gatling",
+        "default_weapon_guid": "f52975b5-d621-4c08-9dcc-3c4bd8170383",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_bottom/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_bottom",
+        "type": "gun",
+        "size": 5,
+        "size_min": 5,
+        "size_inferred": false,
+        "default_weapon_name": "AD5B Ballistic Gatling",
+        "default_weapon_guid": "f52975b5-d621-4c08-9dcc-3c4bd8170383",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_bottom/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_bottom",
+        "type": "gun",
+        "size": 5,
+        "size_min": 5,
+        "size_inferred": false,
+        "default_weapon_name": "AD5B Ballistic Gatling",
+        "default_weapon_guid": "f52975b5-d621-4c08-9dcc-3c4bd8170383",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_bottom/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_bottom",
+        "type": "gun",
+        "size": 5,
+        "size_min": 5,
+        "size_inferred": false,
+        "default_weapon_name": "AD5B Ballistic Gatling",
+        "default_weapon_guid": "f52975b5-d621-4c08-9dcc-3c4bd8170383",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_assault_remote_turret_left/hardpoint_class_2",
+        "parent_port": "hardpoint_assault_remote_turret_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_assault_remote_turret_left/hardpoint_class_2",
+        "parent_port": "hardpoint_assault_remote_turret_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_assault_remote_turret_left/hardpoint_class_2",
+        "parent_port": "hardpoint_assault_remote_turret_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_assault_remote_turret_left/hardpoint_class_2",
+        "parent_port": "hardpoint_assault_remote_turret_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_assault_remote_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_assault_remote_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_assault_remote_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_assault_remote_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_assault_remote_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_assault_remote_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_assault_remote_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_assault_remote_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_left/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_left/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_left/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_left/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_interior/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_interior",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "Scorpion GT-215 Gatling",
+        "default_weapon_guid": "7034e330-3d22-4e89-83cb-c01815dbb875",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_interior/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_interior",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "Scorpion GT-215 Gatling",
+        "default_weapon_guid": "7034e330-3d22-4e89-83cb-c01815dbb875",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_assault_remote_turret_left/hardpoint_weapon_shroud",
+        "parent_port": "hardpoint_assault_remote_turret_left",
+        "type": "gun",
+        "size": null,
+        "size_inferred": false,
+        "default_weapon_name": null,
+        "default_weapon_guid": "656d9de4-2d7f-48c7-a9b4-3cc2485227cc",
+        "source_detail": "inline-fallback"
+      },
+      {
+        "port": "hardpoint_assault_remote_turret_right/hardpoint_weapon_shroud",
+        "parent_port": "hardpoint_assault_remote_turret_right",
+        "type": "gun",
+        "size": null,
+        "size_inferred": false,
+        "default_weapon_name": null,
+        "default_weapon_guid": "656d9de4-2d7f-48c7-a9b4-3cc2485227cc",
+        "source_detail": "inline-fallback"
+      },
+      {
+        "port": "hardpoint_manned_turret_bottom/hardpoint_weapon_shroud",
+        "parent_port": "hardpoint_manned_turret_bottom",
+        "type": "gun",
+        "size": null,
+        "size_inferred": false,
+        "default_weapon_name": null,
+        "default_weapon_guid": "5cbe1d94-8bf8-48f4-9735-e329333728e1",
+        "source_detail": "inline-fallback"
+      }
+    ],
+    "components": [
+      {
+        "type": "Power Plant",
+        "name": "QuadraCell MX",
+        "full": "QuadraCell MX Mil/A S3 Power Plant",
+        "size": 3,
+        "grade": "A",
+        "class": "Mil",
+        "count": 2
+      },
+      {
+        "type": "Cooler",
+        "name": "Tempest",
+        "full": "Tempest Mil/B S3 Cooler",
+        "size": 3,
+        "grade": "B",
+        "class": "Mil",
+        "count": 3
+      },
+      {
+        "type": "Shield Generator",
+        "name": "FullBlock",
+        "full": "FullBlock Mil/B S3 Shield Generator",
+        "size": 3,
+        "grade": "B",
+        "class": "Mil",
+        "count": 4
+      },
+      {
+        "type": "Quantum Drive",
+        "name": "Balandin",
+        "full": "Balandin Mil/B S3 Quantum Drive",
+        "size": 3,
+        "grade": "B",
+        "class": "Mil",
+        "count": 1
+      }
+    ],
+    "cargo_scu": 1440
+  },
+  {
+    "id": "DRAK_Ironclad_Boarded_001",
+    "name": "DRAK Ironclad Boarded 001",
+    "source": "rec-auto",
+    "match": "auto-discovered",
+    "size": null,
+    "manufacturer": "Drake Interplanetary",
+    "hardpoints": [
+      {
+        "port": "hardpoint_manned_turret_bottom/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_bottom",
+        "type": "gun",
+        "size": 5,
+        "size_min": 5,
+        "size_inferred": false,
+        "default_weapon_name": "AD5B Ballistic Gatling",
+        "default_weapon_guid": "f52975b5-d621-4c08-9dcc-3c4bd8170383",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_bottom/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_bottom",
+        "type": "gun",
+        "size": 5,
+        "size_min": 5,
+        "size_inferred": false,
+        "default_weapon_name": "AD5B Ballistic Gatling",
+        "default_weapon_guid": "f52975b5-d621-4c08-9dcc-3c4bd8170383",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_left/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_left/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_interior/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_interior",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "Scorpion GT-215 Gatling",
+        "default_weapon_guid": "7034e330-3d22-4e89-83cb-c01815dbb875",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_interior/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_interior",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "Scorpion GT-215 Gatling",
+        "default_weapon_guid": "7034e330-3d22-4e89-83cb-c01815dbb875",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_bottom/hardpoint_weapon_shroud",
+        "parent_port": "hardpoint_manned_turret_bottom",
+        "type": "gun",
+        "size": null,
+        "size_inferred": false,
+        "default_weapon_name": null,
+        "default_weapon_guid": "a20a3a4b-d659-4de6-b167-05854f666da4",
+        "source_detail": "inline-fallback"
+      }
+    ],
+    "components": [
+      {
+        "type": "Power Plant",
+        "name": "Ginzel",
+        "full": "Ginzel Ind/C S3 Power Plant",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 2
+      },
+      {
+        "type": "Cooler",
+        "name": "ThermalCore",
+        "full": "ThermalCore Ind/C S3 Cooler",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 3
+      },
+      {
+        "type": "Shield Generator",
+        "name": "Stronghold",
+        "full": "Stronghold Ind/C S3 Shield Generator",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 4
+      },
+      {
+        "type": "Quantum Drive",
+        "name": "Kama",
+        "full": "Kama Ind/C S3 Quantum Drive",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 1
+      }
+    ],
+    "cargo_scu": 2200
+  },
+  {
+    "id": "DRAK_Ironclad_Boarded_002",
+    "name": "DRAK Ironclad Boarded 002",
+    "source": "rec-auto",
+    "match": "auto-discovered",
+    "size": null,
+    "manufacturer": "Drake Interplanetary",
+    "hardpoints": [
+      {
+        "port": "hardpoint_manned_turret_bottom/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_bottom",
+        "type": "gun",
+        "size": 5,
+        "size_min": 5,
+        "size_inferred": false,
+        "default_weapon_name": "AD5B Ballistic Gatling",
+        "default_weapon_guid": "f52975b5-d621-4c08-9dcc-3c4bd8170383",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_bottom/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_bottom",
+        "type": "gun",
+        "size": 5,
+        "size_min": 5,
+        "size_inferred": false,
+        "default_weapon_name": "AD5B Ballistic Gatling",
+        "default_weapon_guid": "f52975b5-d621-4c08-9dcc-3c4bd8170383",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_left/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_left/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_interior/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_interior",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "Scorpion GT-215 Gatling",
+        "default_weapon_guid": "7034e330-3d22-4e89-83cb-c01815dbb875",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_interior/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_interior",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "Scorpion GT-215 Gatling",
+        "default_weapon_guid": "7034e330-3d22-4e89-83cb-c01815dbb875",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_bottom/hardpoint_weapon_shroud",
+        "parent_port": "hardpoint_manned_turret_bottom",
+        "type": "gun",
+        "size": null,
+        "size_inferred": false,
+        "default_weapon_name": null,
+        "default_weapon_guid": "a20a3a4b-d659-4de6-b167-05854f666da4",
+        "source_detail": "inline-fallback"
+      }
+    ],
+    "components": [
+      {
+        "type": "Power Plant",
+        "name": "Ginzel",
+        "full": "Ginzel Ind/C S3 Power Plant",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 2
+      },
+      {
+        "type": "Cooler",
+        "name": "ThermalCore",
+        "full": "ThermalCore Ind/C S3 Cooler",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 3
+      },
+      {
+        "type": "Shield Generator",
+        "name": "Stronghold",
+        "full": "Stronghold Ind/C S3 Shield Generator",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 4
+      },
+      {
+        "type": "Quantum Drive",
+        "name": "Kama",
+        "full": "Kama Ind/C S3 Quantum Drive",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 1
+      }
+    ],
+    "cargo_scu": 2200
+  },
+  {
+    "id": "DRAK_Ironclad_Collector_Industrial",
+    "name": "DRAK Ironclad Collector Industrial",
+    "source": "rec-auto",
+    "match": "auto-discovered",
+    "size": null,
+    "manufacturer": "Drake Interplanetary",
+    "hardpoints": [
+      {
+        "port": "hardpoint_manned_turret_bottom/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_bottom",
+        "type": "gun",
+        "size": 5,
+        "size_min": 5,
+        "size_inferred": false,
+        "default_weapon_name": "AD5B Ballistic Gatling",
+        "default_weapon_guid": "f52975b5-d621-4c08-9dcc-3c4bd8170383",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_bottom/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_bottom",
+        "type": "gun",
+        "size": 5,
+        "size_min": 5,
+        "size_inferred": false,
+        "default_weapon_name": "AD5B Ballistic Gatling",
+        "default_weapon_guid": "f52975b5-d621-4c08-9dcc-3c4bd8170383",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_manned_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_left/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_left/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_left",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_right/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_right",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "SW16BR3 “Shredder” Repeater",
+        "default_weapon_guid": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_interior/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_interior",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "Scorpion GT-215 Gatling",
+        "default_weapon_guid": "7034e330-3d22-4e89-83cb-c01815dbb875",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_remote_turret_interior/hardpoint_class_2",
+        "parent_port": "hardpoint_remote_turret_interior",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "Scorpion GT-215 Gatling",
+        "default_weapon_guid": "7034e330-3d22-4e89-83cb-c01815dbb875",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_manned_turret_bottom/hardpoint_weapon_shroud",
+        "parent_port": "hardpoint_manned_turret_bottom",
+        "type": "gun",
+        "size": null,
+        "size_inferred": false,
+        "default_weapon_name": null,
+        "default_weapon_guid": "a20a3a4b-d659-4de6-b167-05854f666da4",
+        "source_detail": "inline-fallback"
+      }
+    ],
+    "components": [
+      {
+        "type": "Power Plant",
+        "name": "QuadraCell MX",
+        "full": "QuadraCell MX Mil/A S3 Power Plant",
+        "size": 3,
+        "grade": "A",
+        "class": "Mil",
+        "count": 2
+      },
+      {
+        "type": "Cooler",
+        "name": "Ice-Flush",
+        "full": "Ice-Flush Ind/B S3 Cooler",
+        "size": 3,
+        "grade": "B",
+        "class": "Ind",
+        "count": 3
+      },
+      {
+        "type": "Shield Generator",
+        "name": "Barbican",
+        "full": "Barbican Ind/B S3 Shield Generator",
+        "size": 3,
+        "grade": "B",
+        "class": "Ind",
+        "count": 4
+      },
+      {
+        "type": "Quantum Drive",
+        "name": "Agni",
+        "full": "Agni Ind/B S3 Quantum Drive",
+        "size": 3,
+        "grade": "B",
+        "class": "Ind",
+        "count": 1
+      }
+    ],
+    "cargo_scu": 2200
+  },
+  {
     "id": "DRAK_Marauder",
     "name": "DRAK Marauder",
     "source": "rec-auto",
@@ -28379,6 +29959,112 @@
         "size": 1,
         "grade": "C",
         "class": "Civ",
+        "count": 1
+      }
+    ],
+    "cargo_scu": 0
+  },
+  {
+    "id": "DRAK_Pitbull_Collector_Stealth",
+    "name": "DRAK Pitbull Collector Stealth",
+    "source": "rec-auto",
+    "match": "auto-discovered",
+    "size": null,
+    "manufacturer": "Drake Interplanetary",
+    "hardpoints": [
+      {
+        "port": "hardpoint_weapon_left_lower/hardpoint_class_2",
+        "parent_port": "hardpoint_weapon_left_lower",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "CF-227 Badger Repeater",
+        "default_weapon_guid": "5453a817-dfd4-4143-aa11-840ca428540c",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_weapon_right_lower/hardpoint_class_2",
+        "parent_port": "hardpoint_weapon_right_lower",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "CF-227 Badger Repeater",
+        "default_weapon_guid": "5453a817-dfd4-4143-aa11-840ca428540c",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_weapon_left_upper/hardpoint_class_2",
+        "parent_port": "hardpoint_weapon_left_upper",
+        "type": "gun",
+        "size": 1,
+        "size_min": 1,
+        "size_inferred": false,
+        "default_weapon_name": "CF-117 Bulldog Repeater",
+        "default_weapon_guid": "c9c2bb19-3298-448e-a117-043e082a1c74",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_weapon_left_wing/hardpoint_class_2",
+        "parent_port": "hardpoint_weapon_left_wing",
+        "type": "gun",
+        "size": 1,
+        "size_min": 1,
+        "size_inferred": false,
+        "default_weapon_name": "CF-117 Bulldog Repeater",
+        "default_weapon_guid": "c9c2bb19-3298-448e-a117-043e082a1c74",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_weapon_right_upper/hardpoint_class_2",
+        "parent_port": "hardpoint_weapon_right_upper",
+        "type": "gun",
+        "size": 1,
+        "size_min": 1,
+        "size_inferred": false,
+        "default_weapon_name": "CF-117 Bulldog Repeater",
+        "default_weapon_guid": "c9c2bb19-3298-448e-a117-043e082a1c74",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_weapon_right_wing/hardpoint_class_2",
+        "parent_port": "hardpoint_weapon_right_wing",
+        "type": "gun",
+        "size": 1,
+        "size_min": 1,
+        "size_inferred": false,
+        "default_weapon_name": "CF-117 Bulldog Repeater",
+        "default_weapon_guid": "c9c2bb19-3298-448e-a117-043e082a1c74",
+        "source_detail": "mount"
+      }
+    ],
+    "components": [
+      {
+        "type": "Power Plant",
+        "name": "DeltaMax",
+        "full": "DeltaMax Sth/B S1 Power Plant",
+        "size": 1,
+        "grade": "B",
+        "class": "Sth",
+        "count": 1
+      },
+      {
+        "type": "Cooler",
+        "name": "VaporBlock",
+        "full": "VaporBlock Sth/B S1 Cooler",
+        "size": 1,
+        "grade": "B",
+        "class": "Sth",
+        "count": 1
+      },
+      {
+        "type": "Shield Generator",
+        "name": "Veil",
+        "full": "Veil Sth/B S1 Shield Generator",
+        "size": 1,
+        "grade": "B",
+        "class": "Sth",
         "count": 1
       }
     ],
@@ -30426,6 +32112,342 @@
     "cargo_scu": 0
   },
   {
+    "id": "MISC_Starfarer_Boarded_001",
+    "name": "MISC Starfarer Boarded 001",
+    "source": "rec-auto",
+    "match": "auto-discovered",
+    "size": null,
+    "manufacturer": "Musashi Industrial & Starflight Concern",
+    "hardpoints": [
+      {
+        "port": "hardpoint_front_turret/turret_left",
+        "parent_port": "hardpoint_front_turret",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_front_turret/turret_right",
+        "parent_port": "hardpoint_front_turret",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_sidecannon_left/hardpoint_weapon_01",
+        "parent_port": "hardpoint_sidecannon_left",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "M6A Cannon",
+        "default_weapon_guid": "52c1793e-5610-4daa-aafe-a8cf55e60283",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_sidecannon_left/hardpoint_weapon_02",
+        "parent_port": "hardpoint_sidecannon_left",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "M6A Cannon",
+        "default_weapon_guid": "52c1793e-5610-4daa-aafe-a8cf55e60283",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_sidecannon_right/hardpoint_weapon_01",
+        "parent_port": "hardpoint_sidecannon_right",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "M6A Cannon",
+        "default_weapon_guid": "52c1793e-5610-4daa-aafe-a8cf55e60283",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_sidecannon_right/hardpoint_weapon_02",
+        "parent_port": "hardpoint_sidecannon_right",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "M6A Cannon",
+        "default_weapon_guid": "52c1793e-5610-4daa-aafe-a8cf55e60283",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_rear_left_turret/turret_left",
+        "parent_port": "hardpoint_rear_left_turret",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_rear_left_turret/turret_right",
+        "parent_port": "hardpoint_rear_left_turret",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_rear_right_turret/turret_left",
+        "parent_port": "hardpoint_rear_right_turret",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_rear_right_turret/turret_right",
+        "parent_port": "hardpoint_rear_right_turret",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      }
+    ],
+    "components": [
+      {
+        "type": "Power Plant",
+        "name": "Ginzel",
+        "full": "Ginzel Ind/C S3 Power Plant",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 1
+      },
+      {
+        "type": "Power Plant",
+        "name": "SuperDrive",
+        "full": "SuperDrive Mil/C S3 Power Plant",
+        "size": 3,
+        "grade": "C",
+        "class": "Mil",
+        "count": 1
+      },
+      {
+        "type": "Cooler",
+        "name": "ThermalCore",
+        "full": "ThermalCore Ind/C S3 Cooler",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 2
+      },
+      {
+        "type": "Shield Generator",
+        "name": "Stronghold",
+        "full": "Stronghold Ind/C S3 Shield Generator",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 3
+      },
+      {
+        "type": "Quantum Drive",
+        "name": "Kama",
+        "full": "Kama Ind/C S3 Quantum Drive",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 1
+      }
+    ],
+    "cargo_scu": 291
+  },
+  {
+    "id": "MISC_Starfarer_Boarded_002",
+    "name": "MISC Starfarer Boarded 002",
+    "source": "rec-auto",
+    "match": "auto-discovered",
+    "size": null,
+    "manufacturer": "Musashi Industrial & Starflight Concern",
+    "hardpoints": [
+      {
+        "port": "hardpoint_front_turret/turret_left",
+        "parent_port": "hardpoint_front_turret",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_front_turret/turret_right",
+        "parent_port": "hardpoint_front_turret",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_sidecannon_left/hardpoint_weapon_01",
+        "parent_port": "hardpoint_sidecannon_left",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "M6A Cannon",
+        "default_weapon_guid": "52c1793e-5610-4daa-aafe-a8cf55e60283",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_sidecannon_left/hardpoint_weapon_02",
+        "parent_port": "hardpoint_sidecannon_left",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "M6A Cannon",
+        "default_weapon_guid": "52c1793e-5610-4daa-aafe-a8cf55e60283",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_sidecannon_right/hardpoint_weapon_01",
+        "parent_port": "hardpoint_sidecannon_right",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "M6A Cannon",
+        "default_weapon_guid": "52c1793e-5610-4daa-aafe-a8cf55e60283",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_sidecannon_right/hardpoint_weapon_02",
+        "parent_port": "hardpoint_sidecannon_right",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "M6A Cannon",
+        "default_weapon_guid": "52c1793e-5610-4daa-aafe-a8cf55e60283",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_rear_left_turret/turret_left",
+        "parent_port": "hardpoint_rear_left_turret",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_rear_left_turret/turret_right",
+        "parent_port": "hardpoint_rear_left_turret",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_rear_right_turret/turret_left",
+        "parent_port": "hardpoint_rear_right_turret",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_rear_right_turret/turret_right",
+        "parent_port": "hardpoint_rear_right_turret",
+        "type": "gun",
+        "size": 3,
+        "size_min": 3,
+        "size_inferred": false,
+        "default_weapon_name": "CF-337 Panther Repeater",
+        "default_weapon_guid": "bd13235d-1261-4b71-b32f-aed1a8beb526",
+        "source_detail": "mount"
+      }
+    ],
+    "components": [
+      {
+        "type": "Power Plant",
+        "name": "Ginzel",
+        "full": "Ginzel Ind/C S3 Power Plant",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 1
+      },
+      {
+        "type": "Power Plant",
+        "name": "SuperDrive",
+        "full": "SuperDrive Mil/C S3 Power Plant",
+        "size": 3,
+        "grade": "C",
+        "class": "Mil",
+        "count": 1
+      },
+      {
+        "type": "Cooler",
+        "name": "ThermalCore",
+        "full": "ThermalCore Ind/C S3 Cooler",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 2
+      },
+      {
+        "type": "Shield Generator",
+        "name": "Stronghold",
+        "full": "Stronghold Ind/C S3 Shield Generator",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 3
+      },
+      {
+        "type": "Quantum Drive",
+        "name": "Kama",
+        "full": "Kama Ind/C S3 Quantum Drive",
+        "size": 3,
+        "grade": "C",
+        "class": "Ind",
+        "count": 1
+      }
+    ],
+    "cargo_scu": 291
+  },
+  {
     "id": "MISC_Starlancer_Max",
     "name": "MISC Starlancer Max",
     "source": "rec-auto",
@@ -30851,6 +32873,90 @@
       }
     ],
     "cargo_scu": 96
+  },
+  {
+    "id": "MISC_Starlite_Collector_Industrial",
+    "name": "MISC Starlite Collector Industrial",
+    "source": "rec-auto",
+    "match": "auto-discovered",
+    "size": null,
+    "manufacturer": "Musashi Industrial & Starflight Concern",
+    "hardpoints": [
+      {
+        "port": "hardpoint_turret/hardpoint_class_2",
+        "parent_port": "hardpoint_turret",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "CF-227 Badger Repeater",
+        "default_weapon_guid": "5453a817-dfd4-4143-aa11-840ca428540c",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_turret/hardpoint_class_2",
+        "parent_port": "hardpoint_turret",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "CF-227 Badger Repeater",
+        "default_weapon_guid": "5453a817-dfd4-4143-aa11-840ca428540c",
+        "source_detail": "mount-nested"
+      },
+      {
+        "port": "hardpoint_weapon_left/hardpoint_class_2",
+        "parent_port": "hardpoint_weapon_left",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "CF-227 Badger Repeater",
+        "default_weapon_guid": "5453a817-dfd4-4143-aa11-840ca428540c",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_weapon_right/hardpoint_class_2",
+        "parent_port": "hardpoint_weapon_right",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "CF-227 Badger Repeater",
+        "default_weapon_guid": "5453a817-dfd4-4143-aa11-840ca428540c",
+        "source_detail": "mount"
+      }
+    ],
+    "components": [
+      {
+        "type": "Power Plant",
+        "name": "QuadraCell",
+        "full": "QuadraCell Mil/A S1 Power Plant",
+        "size": 1,
+        "grade": "A",
+        "class": "Mil",
+        "count": 1
+      },
+      {
+        "type": "Cooler",
+        "name": "Eco-Flow",
+        "full": "Eco-Flow Ind/B S1 Cooler",
+        "size": 1,
+        "grade": "B",
+        "class": "Ind",
+        "count": 2
+      },
+      {
+        "type": "Quantum Drive",
+        "name": "Colossus",
+        "full": "Colossus Ind/B S1 Quantum Drive",
+        "size": 1,
+        "grade": "B",
+        "class": "Ind",
+        "count": 1
+      }
+    ],
+    "cargo_scu": 0
   },
   {
     "id": "MRAI_Guardian_Military",
@@ -32254,6 +34360,192 @@
     ],
     "cargo_scu": 100,
     "disabled": true
+  },
+  {
+    "id": "ORIG_m60",
+    "name": "ORIG m60",
+    "source": "rec-auto",
+    "match": "auto-discovered",
+    "size": null,
+    "manufacturer": "Origin Jumpworks",
+    "hardpoints": [
+      {
+        "port": "hardpoint_weapon_gun_class1_left_wing/hardpoint_class_2",
+        "parent_port": "hardpoint_weapon_gun_class1_left_wing",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "Omnisky VI Cannon",
+        "default_weapon_guid": "1893e596-acaf-49bc-b367-e43e99c2925f",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_weapon_gun_class1_right_wing/hardpoint_class_2",
+        "parent_port": "hardpoint_weapon_gun_class1_right_wing",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "Omnisky VI Cannon",
+        "default_weapon_guid": "1893e596-acaf-49bc-b367-e43e99c2925f",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_weapon_left_wing_outer/hardpoint_class_2",
+        "parent_port": "hardpoint_weapon_left_wing_outer",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "Omnisky VI Cannon",
+        "default_weapon_guid": "1893e596-acaf-49bc-b367-e43e99c2925f",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_weapon_right_wing_outer/hardpoint_class_2",
+        "parent_port": "hardpoint_weapon_right_wing_outer",
+        "type": "gun",
+        "size": 2,
+        "size_min": 2,
+        "size_inferred": false,
+        "default_weapon_name": "Omnisky VI Cannon",
+        "default_weapon_guid": "1893e596-acaf-49bc-b367-e43e99c2925f",
+        "source_detail": "mount"
+      }
+    ],
+    "components": [
+      {
+        "type": "Power Plant",
+        "name": "StarHeart",
+        "full": "StarHeart Cmp/B S1 Power Plant",
+        "size": 1,
+        "grade": "B",
+        "class": "Cmp",
+        "count": 1
+      },
+      {
+        "type": "Cooler",
+        "name": "ZeroRush",
+        "full": "ZeroRush Cmp/B S1 Cooler",
+        "size": 1,
+        "grade": "B",
+        "class": "Cmp",
+        "count": 2
+      },
+      {
+        "type": "Shield Generator",
+        "name": "Jaghte",
+        "full": "Jaghte Cmp/B S1 Shield Generator",
+        "size": 1,
+        "grade": "B",
+        "class": "Cmp",
+        "count": 1
+      },
+      {
+        "type": "Quantum Drive",
+        "name": "FoxFire",
+        "full": "FoxFire S1 Quantum Drive",
+        "size": 1,
+        "grade": null,
+        "class": null,
+        "count": 1
+      }
+    ],
+    "cargo_scu": 0
+  },
+  {
+    "id": "ORIG_m80_Collector_Stealth",
+    "name": "ORIG m80 Collector Stealth",
+    "source": "rec-auto",
+    "match": "auto-discovered",
+    "size": null,
+    "manufacturer": "Origin Jumpworks",
+    "hardpoints": [
+      {
+        "port": "hardpoint_weapon_frontleft/hardpoint_class_2",
+        "parent_port": "hardpoint_weapon_frontleft",
+        "type": "gun",
+        "size": 5,
+        "size_min": 5,
+        "size_inferred": false,
+        "default_weapon_name": "CF-557 Galdereen Repeater",
+        "default_weapon_guid": "4170fcb0-0cef-4228-a3d5-7efc41ba4ea3",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_weapon_frontright/hardpoint_class_2",
+        "parent_port": "hardpoint_weapon_frontright",
+        "type": "gun",
+        "size": 5,
+        "size_min": 5,
+        "size_inferred": false,
+        "default_weapon_name": "CF-557 Galdereen Repeater",
+        "default_weapon_guid": "4170fcb0-0cef-4228-a3d5-7efc41ba4ea3",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_weapon_rearleft/hardpoint_class_2",
+        "parent_port": "hardpoint_weapon_rearleft",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      },
+      {
+        "port": "hardpoint_weapon_rearright/hardpoint_class_2",
+        "parent_port": "hardpoint_weapon_rearright",
+        "type": "gun",
+        "size": 4,
+        "size_min": 4,
+        "size_inferred": false,
+        "default_weapon_name": "CF-447 Rhino Repeater",
+        "default_weapon_guid": "ecac1df2-4f6f-49df-9cce-f188d118a789",
+        "source_detail": "mount"
+      }
+    ],
+    "components": [
+      {
+        "type": "Power Plant",
+        "name": "GammaMax",
+        "full": "GammaMax Sth/B S2 Power Plant",
+        "size": 2,
+        "grade": "B",
+        "class": "Sth",
+        "count": 2
+      },
+      {
+        "type": "Cooler",
+        "name": "IceBox",
+        "full": "IceBox Sth/B S2 Cooler",
+        "size": 2,
+        "grade": "B",
+        "class": "Sth",
+        "count": 1
+      },
+      {
+        "type": "Shield Generator",
+        "name": "Sheut",
+        "full": "Sheut Sth/B S2 Shield Generator",
+        "size": 2,
+        "grade": "B",
+        "class": "Sth",
+        "count": 2
+      },
+      {
+        "type": "Quantum Drive",
+        "name": "Bolt",
+        "full": "Bolt Sth/B S2 Quantum Drive",
+        "size": 2,
+        "grade": "B",
+        "class": "Sth",
+        "count": 1
+      }
+    ],
+    "cargo_scu": 0
   },
   {
     "id": "ORIG_X1_Force",
